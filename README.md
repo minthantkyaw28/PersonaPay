@@ -1,4 +1,4 @@
-<![CDATA[# PersonaPay — Agentic Identity Licensing Protocol
+<![CDATA[# 
 
 > **AI agents must pay before they use your voice, face, or likeness.**  
 > Built on Hedera Testnet · FastAPI · Next.js · Real on-chain transactions.
